@@ -22,7 +22,7 @@ The data model is coloured to aid readability in this document:
     organisations that have a set of identifiers (such as MSA and
     AUS-MEAT registrations for plants).
 
--   **Red entities** provide information about a lot of animals and the
+-   ![Red entities](https://github.com/Integrity-Systems-Company/common_carcase_schema/blob/main/images/Red.png) provide information about a lot of animals and the
     context or supply chain location in which carcase information is
     recorded. These entities include a "consignment" of animals received
     by a plant with a declaration; a "lot" of animals from that
@@ -31,12 +31,12 @@ The data model is coloured to aid readability in this document:
     the identification details for each animal (such as NLIS
     identifiers).
 
--   **Orange entities** are reference values that support identification
+-   ![Orange entities](https://github.com/Integrity-Systems-Company/common_carcase_schema/blob/main/images/Orange.png) are reference values that support identification
     of the specific standard (including AUS-MEAT and MSA standards),
     metric (for instance "Fat Depth", "Hot Standard Carcase Weight", or
     "Marbling") and method and qualifier used for an observation.
 
--   **Green entities** will support delivery of carcase observations,
+-   ![Green entities](https://github.com/Integrity-Systems-Company/common_carcase_schema/blob/main/images/Green.png) will support delivery of carcase observations,
     identifying the carcase, the date, time, and point of observation,
     and a set of observation values -- each with its standard, metric,
     method, and optionally qualifier.
