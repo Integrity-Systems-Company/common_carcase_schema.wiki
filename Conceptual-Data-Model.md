@@ -183,27 +183,26 @@ the metric is measured.
 
 ### Standard 
 
-  AUS-MEAT
-
-  MSA
-
-  DEXA
-
-  Disease
+| Standard |
+| -------- |
+| AUS-MEAT |
+| MSA      |
+| DEXA     |
+| Disease  |
 
 ### Metric 
 
-  **Standard**   **Metric**
-  -------------- --------------
-  AUS-MEAT       marbling
-  MSA            marbling
-  MSA            ossification
-  MSA            hump
-  AUS-MEAT       hotCarcaseWt
-  AUS-MEAT       fatDepth
-  DEXA           primalLean
+| Standard   | Metric       |
+| -----------| -------------|
+| AUS-MEAT   | marbling     |
+| MSA        | marbling     |
+| MSA        | ossification |
+| MSA        | hump         |
+| AUS-MEAT   | hotCarcaseWt |
+| AUS-MEAT   | fatDepth     |
+| DEXA       | primalLean   |
 
-Note that the same metric may be in more than one standard (e.g.,
+Note that the same metric may be in more than one standard (e.g.
 marbling).
 
 *[1]: Organization entity found at <https://schema.org/Organization>*
