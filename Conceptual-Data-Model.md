@@ -10,7 +10,7 @@ particularly interested might belong.
 
 The data model is coloured to aid readability in this document:
 
--   **Yellow entities** represent industry participants such as
+-   ![Yellow entities](https://github.com/Integrity-Systems-Company/common_carcase_schema/blob/main/images/Yellow.png) represent industry participants such as
     processors, plants, source and producer PICs, and operators. In
     keeping with the approach pioneered by ICAR and used in the original
     draft schema, these are derived from the "Organization" entity
