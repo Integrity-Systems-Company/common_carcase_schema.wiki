@@ -93,14 +93,14 @@ dictionaries:
 | observation    | standard            | \<standard\>                                          | Y            | Refer Standard object. The standard applying to the Method and Metric.                   | |
 | observation    | units               | Enumeration (kg, g, mg, mm, cm,.....)                 | N            | Units of the value                                                                       | |
 | observation    | value               |                                                       | Y            | Value of the observed metric                                                             | |
-| observationSet | carcase             | \<carcase\>                                           | Y            | refer Carcase object                                                                     | |
-| observationSet | carcaseState        | Enumeration (H, C)                                    |              | Indicates whether the observation set is on the hot or cold carcase                      | |
-| observationSet | device              | \<device\>                                            |              | Device used to perform the observation. Refer Device object                              | |
-| observationSet | meta                | \<metadata\>, including New, Modified, Deleted        |              | DataType N= New, M=Modified, D=Deleted                                                   | NLIS \"DataType\" |
-| observationSet | observation DateTime | date-time                                             |              | Time and date of the observation                                                         | |
-| observationSet | observation Location | \<supplyChainLocation\>                               | Y            | refer Supply Chain Location object                                                       | |
-| observationSet | observations \[ \]  | array of observation objects                          | Y            | Array of observationsfor this carcase, side or primal                                    | |
-| observationSet | observer            | \<observer\>                                          |              | Person making the observation. For NLIS = Service Kill Operator                          | Disease \"InspectCode\", MSA \"operator\", NLIS \"Operator\" |
-| observationSet | primalID            | Enumeration (Total, Forequarter, Middle, Hindquarter) |              | Identifies the primal being observed                                                     | |
-| observationSet | sideId              | Enumeration (L, R, B)                                 |              | Indicates the side of the carcase - left, right; 1, 2; OR L, R                           | NLIS \"QualCarcUnit\" |
+| observation Set | carcase             | \<carcase\>                                           | Y            | refer Carcase object                                                                     | |
+| observation Set | carcaseState        | Enumeration (H, C)                                    |              | Indicates whether the observation set is on the hot or cold carcase                      | |
+| observation Set | device              | \<device\>                                            |              | Device used to perform the observation. Refer Device object                              | |
+| observation Set | meta                | \<metadata\>, including New, Modified, Deleted        |              | DataType N= New, M=Modified, D=Deleted                                                   | NLIS \"DataType\" |
+| observation Set | observation DateTime | date-time                                             |              | Time and date of the observation                                                         | |
+| observation Set | observation Location | \<supplyChainLocation\>                               | Y            | refer Supply Chain Location object                                                       | |
+| observation Set | observations \[ \]  | array of observation objects                          | Y            | Array of observationsfor this carcase, side or primal                                    | |
+| observation Set | observer            | \<observer\>                                          |              | Person making the observation. For NLIS = Service Kill Operator                          | Disease \"InspectCode\", MSA \"operator\", NLIS \"Operator\" |
+| observation Set | primalID            | Enumeration (Total, Forequarter, Middle, Hindquarter) |              | Identifies the primal being observed                                                     | |
+| observation Set | sideId              | Enumeration (L, R, B)                                 |              | Indicates the side of the carcase - left, right; 1, 2; OR L, R                           | NLIS \"QualCarcUnit\" |
 
