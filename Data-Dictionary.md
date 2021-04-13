@@ -80,4 +80,27 @@ dictionaries:
 | interested Party      | picSpecies              | array of strings                                                   |         | Indicates the animal species that the property houses                                  | MSA \"species\" |
 | interested Party      | picStatus               | string                                                             |         | Status of the PIC                                                                      |  |
 | interested Party      | picType                 | string                                                             |         | Type of the PIC                                                                        | NLIS \"SiteType \" |
+| method         | method              | string                                                | Y            | The standardised method name                                                             | |
+| method         | metric              | string                                                | Y            | The metric which is being observed                                                       | |
+| method         | standard            | string                                                | Y            | The standard under which the method is defined.                                          | |
+| metric         | metric              | string                                                | Y            | the metric as measured by the method                                                     | |
+| metric         | standard            | \<standard\>                                          | Y            | Refer Standard object                                                                    | |
+| observation    | method              | \<method\>                                            | Y            | Refer Method object. The method applied to produce the metric.                           | |
+| observation    | metric              | \<metric\>                                            | Y            | The measure being observed                                                               | |
+| observation    | observationSet      | \<observationSet\>                                    | Y            | Refer Observation Set object - includes carcase, location, observationDateTime, observer | |
+| observation    | qualifier           | \<qualifier\>                                         | N            | Refer Qualifier object. A qualifier applied to a metric such as fatSite                  | |
+| observation    | resolution          | float                                                 | N            | Resolution of numeric metrics                                                            | |
+| observation    | standard            | \<standard\>                                          | Y            | Refer Standard object. The standard applying to the Method and Metric.                   | |
+| observation    | units               | Enumeration (kg, g, mg, mm, cm,.....)                 | N            | Units of the value                                                                       | |
+| observation    | value               |                                                       | Y            | Value of the observed metric                                                             | |
+| observationSet | carcase             | \<carcase\>                                           | Y            | refer Carcase object                                                                     | |
+| observationSet | carcaseState        | Enumeration (H, C)                                    |              | Indicates whether the observation set is on the hot or cold carcase                      | |
+| observationSet | device              | \<device\>                                            |              | Device used to perform the observation. Refer Device object                              | |
+| observationSet | meta                | \<metadata\>, including New, Modified, Deleted        |              | DataType N= New, M=Modified, D=Deleted                                                   | NLIS \"DataType\" |
+| observationSet | observationDateTime | date-time                                             |              | Time and date of the observation                                                         | |
+| observationSet | observationLocation | \<supplyChainLocation\>                               | Y            | refer Supply Chain Location object                                                       | |
+| observationSet | observations \[ \]  | array of observation objects                          | Y            | Array of observationsfor this carcase, side or primal                                    | |
+| observationSet | observer            | \<observer\>                                          |              | Person making the observation. For NLIS = Service Kill Operator                          | Disease \"InspectCode\", MSA \"operator\", NLIS \"Operator\" |
+| observationSet | primalID            | Enumeration (Total, Forequarter, Middle, Hindquarter) |              | Identifies the primal being observed                                                     | |
+| observationSet | sideId              | Enumeration (L, R, B)                                 |              | Indicates the side of the carcase - left, right; 1, 2; OR L, R                           | NLIS \"QualCarcUnit\" |
 
